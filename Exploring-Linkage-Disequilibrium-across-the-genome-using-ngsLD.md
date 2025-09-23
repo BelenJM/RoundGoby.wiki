@@ -1,5 +1,5 @@
-#### LD prunning
-We first explore LD decay to set up boundaries on distance for calculating LD between pair of SNPs (i.e. to avoid calculating LD between very close SNPs that are not necessary to do). Script edited based on Danny's.
+#### LD decay
+We first explore LD decay to set up boundaries on distance for calculating LD between pair of SNPs (i.e. to avoid calculating LD between very close SNPs that are not necessary to do). Script edited based on one from Danny's.
 
 ```
 module purge
@@ -71,7 +71,7 @@ echo "LD Decay estimated"
 ```
 
 
-#### Run LD prunning
+#### Calculating LD across pairs of SNPs
 Script edited from Danny's.
 
 ```
@@ -136,7 +136,7 @@ $ngsLD \
   --rnd_sample 0.05 \
   --out "$ngsLD_DIR/ALL_pruned.ld"
 
-# Looks like the header does not have r2
+# Looks like the header does not have r2 so I included it
 sed -i '1isnp1\tsnp2\tdist\tD\tDprime\tr2\tX' "$ngsLD_DIR/ALL_pruned.ld"
 
 ########################
