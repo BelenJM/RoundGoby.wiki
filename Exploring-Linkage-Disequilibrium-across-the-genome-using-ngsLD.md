@@ -152,3 +152,5 @@ $prune_graph/target/release/prune_graph --header \
 
 echo "LD analysis completed."
 ```
+
+We now generated a list of prunned SNPs which I will be filtering for the beagle file to create a new file for PCAngsd.
