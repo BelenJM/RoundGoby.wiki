@@ -1,6 +1,4 @@
-#### Create labels file for all samples:
-
-Create a label file for all samples:
+#### Create labels' file for all samples:
 ```
 awk -F'/' '{split($NF,b,"."); print b[1]}' /home/projects/dp_00007/people/bmen/RoundGoby/data/metadata/bamlists/bamlist.txt > /home/projects/dp_00007/people/bmen/RoundGoby/data/metadata/bamlists/ALL.labels
 ```
